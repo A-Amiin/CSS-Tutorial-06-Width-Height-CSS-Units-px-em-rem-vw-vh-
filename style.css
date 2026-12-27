@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.dev {
+    background-color: black;
+    padding: 50px;
+    height: 50%;
+}
+
+h1 {
+    background-color: yellow;
+  color: red;
+  font-size: 2rem; 
+  /* 50 px */
+  padding: 2rem;
+  /* 2 * 50 px = 100 px */
+  margin: 0;
+}
